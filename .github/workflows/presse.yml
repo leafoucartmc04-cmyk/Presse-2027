@@ -20,7 +20,7 @@ jobs:
           from datetime import datetime, timezone
 
           feeds = {
-              "local": "https://www.francebleu.fr/rss/azur.xml",
+              "local": "https://news.google.com/rss/search?q=Nice+Alpes-Maritimes&hl=fr&gl=FR&ceid=FR:fr",
               "national": "https://www.francetvinfo.fr/titres.rss",
               "international": "https://www.france24.com/fr/rss",
               "culturel": "https://www.telerama.fr/rss/cinema.xml",
